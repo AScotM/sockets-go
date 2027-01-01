@@ -1,0 +1,4 @@
+/sockets-go
+*.test
+*.jsonl
+coverage.out
